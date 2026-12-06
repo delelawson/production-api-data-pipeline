@@ -7,7 +7,7 @@ A Python-based ETL (Extract, Transform, Load) pipeline that retrieves data from 
 
 This project demonstrates the development of a modular and testable data pipeline designed to automate API data extraction, transformation, validation, and storage.
 
-The pipeline retrieves post records from the JSONPlaceholder REST API and processes them through a structured ETL workflow.
+The pipeline retrieves post records from the JSON Placeholder REST API and processes them through a structured ETL workflow.
 
 It also incorporates error handling, environment-based configuration, logging, and automated testing to improve reliability and maintainability.
 
